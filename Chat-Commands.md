@@ -78,11 +78,15 @@ Kicks a player and bans them from rejoining
 ## `poplimit <value>`
 Sets a limit for the number of players in the room. When the limit is full, room is protected with a random password. Set value to zero to turn this off
 
-## `stats <value>`
+## `statsmod on/off`
 Toggles the logging and announcement of goals, assists, wins etc.
 
-## `rank (<player>)`
+## `stats (<player>)`
 Shows the current stats of player
+
+## `top <category>`
+Shows the top three players for a given score type. 
+Category can be one of the following: `attackers`, `defenders`, `goals`, `assists`, `saves`
 
 ## `mode <value>`
 Changes the auto balancing mode. Default value is 4.
