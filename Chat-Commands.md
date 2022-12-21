@@ -1,7 +1,7 @@
 # Notes
 - Command prefix is `.` but `!` works too
 - For commands that take `<player>` as argument, you can type part of their name (case-insensitive) or their `#id`. For example if a player is named `HaRrY` with id `132`, you can type `.avatar rry default` or `.avatar #132 default`
-- Some commands like `.mute`, `.blacklist` etc are only available for admin level 2. If you want to authorize someone with access to all commands, type `.admin <player> 3`
+- Some commands like `.mute`, `.blacklist` etc are only available for admin level 2. If you want to authorize someone with access to all commands, type `.setadminlevel <player> 3`
 
 # Commands
 ## `.help (<cmd>)`
@@ -24,15 +24,15 @@ Gives another player admin rights. You cannot promote/demote someone higher than
 
 Writes text as a bot announcement, in color
 
-## `.m <msg>`
+## `.motd <msg>`
 
 Shorthand to set / send a stored welcome message. Welcome message is sent once to every player who joins the room.
 
-`.m Press X to brake` Saves a new message
+`.motd Press X to brake` Saves a new message
 
-`.m` Sends the stored message
+`.motd` Sends the stored message
 
-`.m clear` Clears the message
+`.motd clear` Clears the message
 
 ## `.mute <player>/all <minutes>`
 `.mute rry 2` Mutes Harry for two minutes
@@ -48,8 +48,6 @@ Toggles the AFK status of a player
 
 ## `.blacklist <key> <value>`
 
-`.blacklist recent` Shows a list of recently left players with their connection strings
-
 `.blacklist ip 3137362E3731222E35352E323039` Saves this conn string and automatically bans them if they join again, even if they change their nickname
 
 `.blacklist name BadBoy` Bans any player who joins with this exact name
@@ -62,24 +60,31 @@ Toggles the AFK status of a player
 Kicks a player
 
 ## `.ban <player> (<reason>)`
-Kicks a player and bans them from rejoining
+Bans a player
 
 ## `.clearban <id>`
 Clears a recent ban. To see recent bans, type `.security recentbans`
 
+`.clearban all`: Clears all bans
+
 ## `.security`
-Allows to take certain security actions, needs admin level 3+
+Allows to take certain security actions, needs admin level 3+. Alias: `sec`
 
 `.security recentbans`: shows recently banned players
+
 `.security recentplayers`: shows recently joined players
+
 `.security captcha [on/off]`: turns on or off captcha when joining room
+
 `.security password [value/random/null]`: sets or clears the room password
 
 ## `gamemode <mode>`
-Changes the auto balancing mode
+Changes the auto balancing mode. Alias: `gm`
 
 `.gamemode manual`: turns off automatic balancing
+
 `.gamemode 4v4 ws`: sets 4v4 and "winner stays" mode
+
 `.gamemode 3v3`: sets 3v3 and automatically mixes all teams after a match
 
 ## `.avatar <player>/all <value>`
@@ -91,7 +96,17 @@ Changes the auto balancing mode
 
 ## `.maps`
 Shows you a list of available stadiums
-`.maps fetch [url]` reads stadium data from a new JSON file
+
+`.maps fetch [url]` reads stadium data from a new JSON file (admin level 4 only)
 
 ## `.load <stadium>`
 Loads a custom stadium
+
+
+## `.kits`
+
+Edits team kits
+
+`.kits 0/1/2` sets kits 0/1/2 etc.
+
+`.kits shuffle on/off` toggles automatic kit color shuffling after each game
