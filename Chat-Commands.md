@@ -1,7 +1,7 @@
 # Notes
 - Command prefix is `.` but `!` works too
 - For commands that take `<player>` as argument, you can type part of their name (case-insensitive) or their `#id`. For example if a player is named `HaRrY` with id `132`, you can type `.avatar rry default` or `.avatar #132 default`
-- Some commands like `.mute`, `.blacklist` etc are only available for admin level 2. If you want to authorize someone with access to all commands, type `.setadminlevel <player> 3`
+- Some commands like `.mute`, `.blacklist` etc are only available for admin level 3. If you want to authorize someone with access to all commands, type `.setadminlevel <player> 3`
 
 # Commands
 ## `.help (<cmd>)`
@@ -100,8 +100,7 @@ Shows you a list of available stadiums
 `.maps fetch [url]` reads stadium data from a new JSON file (admin level 4 only)
 
 ## `.load <stadium>`
-Loads a custom stadium
-
+Loads a custom stadium (if it exists in `.maps` menu)
 
 ## `.kits`
 
