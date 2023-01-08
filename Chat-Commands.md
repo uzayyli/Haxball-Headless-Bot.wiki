@@ -18,7 +18,7 @@
 
 ## `.setadminlevel <player> <level> (hidden)`
 
-Gives another player admin rights. You cannot promote/demote someone higher than your level. Also admin level 4 (room owner) cannot be promoted, they need to know the password.
+Gives another player admin rights. You cannot promote/demote someone higher than your level. Also admin level 4 (room owner) cannot be promoted, they need to know the password. Alias: `sal`
 
 ## `.say <text>`
 
@@ -48,11 +48,13 @@ Toggles the AFK status of a player
 
 ## `.blacklist <key> <value>`
 
-`.blacklist ip 3137362E3731222E35352E323039` Saves this conn string and automatically bans them if they join again, even if they change their nickname
+`.blacklist conn3137362E3731222E35352E323039` Saves this conn string and automatically bans them if they join again, even if they change their nickname
 
 `.blacklist name BadBoy` Bans any player who joins with this exact name
 
 `.blacklist namepart BadB` Bans any player who has the query in their nickname
+
+`.blacklist auth SvfGuAyLb-uQ_gIQNWVufma-VbpyiNdwFjEztnNY_tg` Bans this auth key
 
 `.blacklist clear` Clears the name and IP blacklists
 
@@ -71,8 +73,6 @@ Clears a recent ban. To see recent bans, type `.security recentbans`
 Allows to take certain security actions, needs admin level 3+. Alias: `sec`
 
 `.security recentbans`: shows recently banned players
-
-`.security recentplayers`: shows recently joined players
 
 `.security captcha [on/off]`: turns on or off captcha when joining room
 
