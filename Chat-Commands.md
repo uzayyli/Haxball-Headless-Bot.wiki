@@ -2,6 +2,7 @@
 - Command prefix is `.` but `!` works too
 - For commands that take `<player>` as argument, you can type part of their name (case-insensitive) or their `#id`. For example if a player is named `HaRrY` with id `132`, you can type `.avatar rry default` or `.avatar #132 default`
 - Some commands like `.mute`, `.blacklist` etc are only available for admin level 3. If you want to authorize someone with access to all commands, type `.setadminlevel <player> 3`
+- This wiki is up-to-date for v6.0.5, will update for v6.2.0 soon.. Please type !help in game to see up-to-date descriptions.
 
 # Commands
 ## `.help (<cmd>)`
