@@ -2,7 +2,7 @@
 - Command prefix is `.` but `!` works too
 - For commands that take `<player>` as argument, you can type part of their name (case-insensitive) or their `#id`. For example if a player is named `HaRrY` with id `132`, you can type `.avatar rry default` or `.avatar #132 default`
 - Some commands like `.mute`, `.blacklist` etc are only available for admin level 3. If you want to authorize someone with access to all commands, type `.setadminlevel <player> 3`
-- This wiki is up-to-date for v6.0.5, will update for v6.2.0 soon.. Please type !help in game to see up-to-date descriptions.
+- Almost any command that takes arguments use spaces as separator, so do NOT have spaces in your admin passwords, etc. If a player name has multiple words, use one of the words to refer to them.
 
 # Commands
 ## `.help (<cmd>)`
@@ -16,6 +16,10 @@
 `.admin aDmInPw#*123` Gives you admin rights
 
 `.admin aDmInPw#*123 hidden` Makes you a "hidden" admin. No yellow name but you can still use chat commands.
+
+`.admin trusted list` shows the trusted admins' auth list.
+
+`.admin trusted fetch [url]` updates the trusted admins list.
 
 ## `.setadminlevel <player> <level> (hidden)`
 
@@ -40,8 +44,8 @@ Shorthand to set / send a stored welcome message. Welcome message is sent once t
 
 `.mute #123 0` Unmutes player with id 123
 
-## `.muteall <minutes>`
-Mutes / unmutes everyone (except admins)
+## `.mute all <minutes>`
+Mutes / unmutes everyone (except admins above your level)
 
 ## `.afk (<player>)`
 
@@ -49,11 +53,11 @@ Toggles the AFK status of a player
 
 ## `.blacklist <key> <value>`
 
-`.blacklist conn3137362E3731222E35352E323039` Saves this conn string and automatically bans them if they join again, even if they change their nickname
+`.blacklist conn 3137362E3731222E35352E323039` Saves this conn string and automatically bans them if they join again, even if they change their nickname. More or less the same thing as the game's built-in ban feature.
 
-`.blacklist name BadBoy` Bans any player who joins with this exact name
+`.blacklist name BadBoy` Bans any player who joins with this exact name. Case sensitive
 
-`.blacklist namepart BadB` Bans any player who has the query in their nickname
+`.blacklist namepart BadB` Bans any player who has the query in their nickname. Case insensitive
 
 `.blacklist auth SvfGuAyLb-uQ_gIQNWVufma-VbpyiNdwFjEztnNY_tg` Bans this auth key
 
@@ -79,6 +83,8 @@ Allows to take certain security actions, needs admin level 3+. Alias: `sec`
 
 `.security password [value/random/null]`: sets or clears the room password
 
+`.security multilogin [on/off]`: allows or blocks logins from multiple tabs. off by default
+
 ## `gamemode <mode>`
 Changes the auto balancing mode. Alias: `gm`
 
@@ -103,10 +109,5 @@ Shows you a list of available stadiums
 ## `.load <stadium>`
 Loads a custom stadium (if it exists in `.maps` menu)
 
-## `.kits`
-
-Edits team kits
-
-`.kits 0/1/2` sets kits 0/1/2 etc.
-
-`.kits shuffle on/off` toggles automatic kit color shuffling after each game
+## `.spec <player>`
+Moves the player to spectators, without marking them as AFK, so they will be added back next time someone joins or leaves
