@@ -3,6 +3,7 @@
 - For commands that take `<player>` as argument, you can type part of their name (case-insensitive) or their `#id`. For example if a player is named `HaRrY` with id `132`, you can type `.avatar rry default` or `.avatar #132 default`
 - Some commands like `.mute`, `.blacklist` etc are only available for admin level 3. If you want to authorize someone with access to all commands, type `.setadminlevel <player> 3`
 - Almost any command that takes arguments use spaces as separator, so do NOT have spaces in your admin passwords, etc. If a player name has multiple words, use one of the words to refer to them.
+- This wiki is up-to-date for v6.2, if you use v7, please use `.help` and `.help_params` chat commands in game
 
 # Commands
 ## `.help (<cmd>)`
